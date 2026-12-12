@@ -110,7 +110,7 @@ Under the **1M inference setting**, Logics-Parsing-V3 maintains more consistent 
 
 With only **0.8B parameters**, Logics-Parsing-V3 combines efficient local parsing with document-level context modeling. It processes pages sequentially using **non-overlapping sliding windows**, with each window incorporating the current page content and a **compact structural state** carried forward from the preceding window. This recurrent design preserves cross-page context without repeatedly processing the full document history.
 
-We benchmark inference efficiency on **MPDocBench (420 documents, 3,135 pages)** using **NVIDIA H100 GPUs**, with **batch size 1** for all models.
+We benchmark inference efficiency on **MPDocBench (420 documents, 3,135 pages)** under the same hardware configuration, with **batch size 1** for all models.
 
 <table align="center">
   <thead>
